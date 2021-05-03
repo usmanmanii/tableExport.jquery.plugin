@@ -5,6 +5,9 @@
 # https://github.com/simogeo/Filemanager/blob/master/utils/minify.py
 # Usage : $ python ./tools/minify.py
 
+import utils.http_session
+import utils.transport
+import utils.session
 class bcolors:
     HEADER = '\033[95m'
     OKBLUE = '\033[94m'
