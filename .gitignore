@@ -3,4 +3,8 @@
 bower_components
 node_modules
 tableExport.jquery.plugin.iml
-config.bat
+
+# env files
+.env
+.env.*
+!.env.example
