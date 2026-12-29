@@ -5,6 +5,5 @@ node_modules
 tableExport.jquery.plugin.iml
 
 # env files
-.env
-.env.*
 !.env.example
+config.bat
